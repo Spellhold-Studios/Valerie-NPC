@@ -56,7 +56,7 @@ ALWAYS
 	 *    No exception, everything needs to be converted                                             *
 	 *    setup.tra contains in game texts as well as installation texts and need to be converted    *
 	 * --------------------------------------------------------------------------------------------- */
-		ACTION_DEFINE_ARRAY t2#noconvert BEGIN END
+		ACTION_DEFINE_ARRAY t2#noconvert BEGIN install END
 		// any tra files used in LANGUAGE need to be reloaded after UTF-8 conversion
 		ACTION_DEFINE_ARRAY t2#reload BEGIN setup END
 
@@ -84,8 +84,9 @@ LANGUAGE ~Russian (Translation: JamesMaxwell & Arcanecoast.ru)~
          ~russian~
          ~valerie/lang/russian/setup.tra~
 
-LANGUAGE ~Schinese~
+LANGUAGE ~Simplified Chinese~
          ~schinese~
+         ~valerie/lang/schinese/install.tra~
          ~valerie/lang/schinese/setup.tra~
 
 /* ================================================= *
